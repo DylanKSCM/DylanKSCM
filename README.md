@@ -4,6 +4,10 @@ I'm a supply chain director in multi-store retail. I build the tools my work nee
 
 **[See my portfolio site](https://dylankscm.github.io/Phase-1/)** or [connect on LinkedIn](https://www.linkedin.com/in/dylan-krpan-91a28392/).
 
+## Building now
+
+**[supply-chain-control-tower](https://github.com/DylanKSCM/supply-chain-control-tower)**: one page that shows a supply chain leader what needs a decision today, what it's worth and what happens if they wait. It runs on a made-up retailer with planted problems, so it can publish what it catches and what it misses. **[Try the live demo](https://dylankscm.github.io/supply-chain-control-tower/)**
+
 ## Start here
 
 | Project | What it does |
@@ -21,4 +25,4 @@ I'm a supply chain director in multi-store retail. I build the tools my work nee
 | [sanitize-and-publish-agent](https://github.com/DylanKSCM/sanitize-and-publish-agent) | A Claude Code agent that turns internal work into a clean public repo, with a person approving each step |
 | [claude-prompt-coach](https://github.com/DylanKSCM/claude-prompt-coach) | A Claude Code setup that rewrites plain requests as better prompts and teaches you as you go |
 
-These are public versions of tools I built. Company details are removed and all data is made up.
+The control tower is a new project on a made-up company. The rest are public versions of tools I built. Company details are removed and all data is made up.
