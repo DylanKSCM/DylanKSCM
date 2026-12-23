@@ -4,9 +4,9 @@ I'm a supply chain director in multi-store retail. I build the tools my work nee
 
 **[See my portfolio site](https://dylankscm.github.io/Phase-1/)** or [connect on LinkedIn](https://www.linkedin.com/in/dylan-krpan-91a28392/).
 
-## Building now
+## Featured project
 
-**[supply-chain-control-tower](https://github.com/DylanKSCM/supply-chain-control-tower)**: one page that shows a supply chain leader what needs a decision today, what it's worth and what happens if they wait. It runs on a made-up retailer with planted problems, so it can publish what it catches and what it misses. **[Try the live demo](https://dylankscm.github.io/supply-chain-control-tower/)**
+**[supply-chain-control-tower](https://github.com/DylanKSCM/supply-chain-control-tower)**: one page that shows a supply chain leader what needs a decision today, what it's worth and what happens if they wait. It runs on a made-up retailer with planted problems, so it can publish what it catches and what it misses. **[Try the live demo](https://dylankscm.github.io/supply-chain-control-tower/)** or [read the case study](https://dylankscm.github.io/Phase-1/how-much-does-it-miss.html).
 
 ## Start here
 
